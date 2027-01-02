@@ -1,0 +1,12 @@
+{
+  "name": "Acompanhamento de Faltas, Atividades e Notas",
+  "short_name": "Chamada e Notas",
+  "description": "Sistema de acompanhamento de faltas, atividades, notas e histórico escolar.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f7f6",
+  "theme_color": "#2c3e50",
+  "lang": "pt-BR"
+}
